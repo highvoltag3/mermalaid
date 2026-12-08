@@ -6,6 +6,8 @@
 import * as monaco from 'monaco-editor/esm/vs/editor/editor.api'
 import { loader } from '@monaco-editor/react'
 import editorWorker from 'monaco-editor/esm/vs/editor/editor.worker?worker'
+// The lean editor entry does not register native word-movement keybindings.
+import 'monaco-editor/esm/vs/editor/contrib/wordOperations/browser/wordOperations.js'
 import 'monaco-editor/min/vs/editor/editor.main.css'
 
 declare global {
